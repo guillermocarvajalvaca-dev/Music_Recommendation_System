@@ -1,0 +1,75 @@
+src\coclustering.py
+    F 148:0 get_recommendations - A
+    F 195:0 ranking_songs - A
+    F 32:0 with_error_context - A
+    F 60:0 train_base_coclustering - A
+    F 80:0 tune_coclustering - A
+    F 116:0 predict_pair - A
+src\config.py
+    F 86:0 assert_data_directory - A
+src\content_based.py
+    F 181:0 recommendations - A
+    F 71:0 tokenize - A
+    F 128:0 build_tfidf_matrix - A
+    F 95:0 build_content_corpus - A
+    F 155:0 compute_similarity - A
+    F 44:0 with_error_context - A
+src\data_loader.py
+    F 72:0 load_raw - A
+    F 113:0 _validate_schema - A
+    F 44:0 with_error_context - A
+    F 131:0 merge_datasets - A
+    F 153:0 encode_labels - A
+src\eda.py
+    F 71:0 _setup_style - A
+    F 89:0 _save - A
+    F 112:0 plot_user_activity - A
+    F 146:0 plot_song_popularity - A
+    F 181:0 plot_play_count_distribution - A
+    F 219:0 plot_top_songs - A
+    F 258:0 plot_top_users - A
+    F 299:0 plot_year_distribution - A
+    F 341:0 plot_sparsity_heatmap - A
+    F 390:0 plot_long_tail - A
+    F 445:0 compute_summary_statistics - A
+    F 46:0 with_error_context - A
+    F 483:0 run_full_eda - A
+src\metrics.py
+    F 59:0 precision_recall_at_k - C
+    F 137:0 ndcg_at_k - B
+    F 31:0 with_error_context - A
+src\popularity.py
+    F 54:0 build_popularity_index - A
+    F 89:0 get_popular_recommendations - A
+    F 26:0 with_error_context - A
+src\preprocess.py
+    F 67:0 filter_interactions - A
+    F 116:0 build_surprise_dataset - A
+    F 39:0 with_error_context - A
+    F 142:0 split_dataset - A
+src\gnn\graph_builder.py
+    F 56:0 build_graph - C
+    F 28:0 with_error_context - A
+src\gnn\model.py
+    C 26:0 SongEmbeddingModel - A
+    M 40:4 SongEmbeddingModel.__init__ - A
+    M 55:4 SongEmbeddingModel.forward - A
+src\gnn\recommend.py
+    F 60:0 recommend_songs_gnn - B
+    F 32:0 with_error_context - A
+src\gnn\training.py
+    F 90:0 train_embedding_model - B
+    F 42:0 with_error_context - A
+    F 69:0 _save_loss_curve - A
+src\gnn\walks.py
+    F 57:0 next_step - B
+    F 141:0 generate_skipgram_pairs - B
+    F 107:0 random_walk - A
+    F 30:0 with_error_context - A
+src\utils\logger.py
+    F 17:0 setup_logging - A
+src\utils\seeding.py
+    F 26:0 set_global_seed - A
+
+57 blocks (classes, functions, methods) analyzed.
+Average complexity: A (2.7017543859649122)

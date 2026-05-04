@@ -1,0 +1,37 @@
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "N", "PL", "C4"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.coverage.run]
+source = ["src"]
+omit = [
+    # ADR-001: matplotlib requires a display backend -- headless CI/test env
+    # cannot render figures. Full execution covered by notebook Restart & Run All.
+    "src/eda.py",
+    # ADR-002: GNN training loop targets Colab Pro GPU (T4/A100).
+    # Local execution intentionally disabled by the hybrid pipeline guard in the
+    # notebook. Coverage validated by end-to-end notebook execution on Colab.
+    "src/gnn/training.py",
+    # ADR-003: GNN inference requires a trained checkpoint produced by training.py.
+    # No checkpoint is available in the unit-test environment by design.
+    # Covered by notebook execution after Colab training completes.
+    "src/gnn/recommend.py",
+    # Infrastructure modules: no business logic to unit-test.
+    # Correctness validated by downstream modules that call set_global_seed()
+    # and get_logger() at import time.
+    "src/utils/logger.py",
+    "src/utils/seeding.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+fail_under = 80
